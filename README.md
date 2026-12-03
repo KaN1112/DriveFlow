@@ -101,19 +101,6 @@ Windows SmartScreenの警告が表示される場合があります。
 - Microsoft C++ Build Tools
 - WebView2 Runtime
 
-## 開発モードで起動
-
-```powershell
-npm install
-npm run tauri dev
-```
-
-## ビルド
-
-```powershell
-npm run tauri build
-```
-
 ## セキュリティに関する注意事項
 
 DriveFlowによるセキュリティ検査は、
